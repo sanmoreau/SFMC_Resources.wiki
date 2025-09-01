@@ -38,7 +38,6 @@ hr{border:0;border-top:1px solid #1d2740;margin:20px 0}
   <header>
     <h1>CloudPage SFMC — Limitaciones de CreateSalesforceObject y UpdateSingleSalesforceObject</h1>
     <p class="summary">Análisis práctico de limitaciones, riesgos y patrones de mitigación al usar AMPscript CreateSalesforceObject() y UpdateSingleSalesforceObject() con Marketing Cloud Connect desde una CloudPage.</p>
-    <p class="summary"><strong>Fecha:</strong> 2025-09-01 &middot; <strong>Autor:</strong> SF Recursos — ChatGPT (para Santi)</p>
   </header>
 
   <section class="card">
